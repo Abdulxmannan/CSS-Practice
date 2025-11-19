@@ -1,0 +1,33 @@
+.container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+  gap: 20px;
+  background: bisque;
+}
+
+.container div {
+  width: 250px;
+  height: 150px;
+  background: tomato;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  border-radius: 10px;
+  padding: 20px;
+  transition: transform 0.3s, background-color 0.3s;
+}
+.card:hover {
+  background-color: deepskyblue;
+  transform: scale(1.05);
+}
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
